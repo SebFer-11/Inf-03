@@ -1,0 +1,118 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Cuerpo */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #fafafa;
+  color: #2c2c2c;
+  padding: 40px 20px;
+  line-height: 1.6;
+}
+
+/* Cabecera */
+h1 {
+  text-align: center;
+  font-size: 2.8rem;
+  color: #222;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+h1::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #ff6b6b;
+  margin: 12px auto;
+  border-radius: 2px;
+  animation: expand 1s ease forwards;
+}
+
+@keyframes expand {
+  from { width: 0; }
+  to { width: 60px; }
+}
+
+/* Subtítulos */
+h2 {
+  font-size: 1.9rem;
+  margin: 30px 0 15px;
+  color: #444;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+h2:hover {
+  color: #ff6b6b;
+}
+
+/* Párrafos */
+p {
+  max-width: 750px;
+  margin: 10px auto;
+  font-size: 1.05rem;
+  text-align: justify;
+  padding: 5px;
+  transition: background 0.3s ease;
+}
+
+p:hover {
+  background: rgba(255, 107, 107, 0.08);
+  border-radius: 6px;
+}
+
+/* Imágenes */
+img {
+  display: block;
+  max-width: 90%;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 25px rgba(0,0,0,0.2);
+}
+
+/* Secciones */
+section {
+  margin: 40px auto;
+  padding: 20px;
+  max-width: 1000px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+section:hover {
+  transform: translateY(-5px);
+}
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 20px;
+  background: #ff6b6b;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: #e64c4c;
+  transform: scale(1.05);
+}
+
+div{
+    display: flex;
+    justify-content: center;
+}
